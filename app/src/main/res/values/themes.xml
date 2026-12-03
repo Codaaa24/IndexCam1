@@ -1,0 +1,7 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="red">#E10600</color>
+    <style name="Theme.IndexCam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+</resources>
